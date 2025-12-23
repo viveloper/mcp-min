@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "miniFs": {
+      "command": "node",
+      "args": ["/Users/viveloper/WebstormProjects/mcp-min/index.js", "/Users/viveloper/WebstormProjects/mcp-min"]
+    }
+  }
+}
